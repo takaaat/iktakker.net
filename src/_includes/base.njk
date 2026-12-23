@@ -2,13 +2,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ site.title }}</title>
+    <title>{% if title %}{{ title }} | {% endif %}{{ site.title }}</title>
     <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
     <header>
-        <h1>header</h1>
+        <h1>iktakker's homepage</h1>
     </header>
-    {{ content | safe }}
+    <main>
+        {{ content | safe }}
+    </main>
 </body>
 </html>
