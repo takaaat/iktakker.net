@@ -5,3 +5,5 @@ permalink: /about/
 ---
 
 ## {{ title }}
+
+{{ site.author }}のポートフォリオのようなサイトです。
