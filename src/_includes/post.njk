@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<article>
+    <header>
+        <p>
+            <time>{{ page.date }}</time>
+        </p>
+        <h1>{{ title }}</h1>
+    </header>
+    <div>
+        {{ content | safe }}
+    </div>
+</article>
