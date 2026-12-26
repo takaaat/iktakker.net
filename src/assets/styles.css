@@ -1,0 +1,17 @@
+body {
+    padding: 4vw;
+    max-width: 30em;
+    padding-bottom: 0.5cm;
+}
+
+body::after {
+    background: #ca4444;
+    content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 0.5cm;
+    z-index: 9999;
+    pointer-events: none;
+}
